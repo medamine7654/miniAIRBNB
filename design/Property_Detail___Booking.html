@@ -1,0 +1,455 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunlit Hammamet Apartment — Mini Airbnb</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68cff556d3982201===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B45309',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#1D2C63',
+        'light-tertiary': '#6B3700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCC3',
+        'light-on-tertiary-container': '#4D2600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#8D4B00',
+        'dark-on-tertiary-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Hanken Grotesk"', 'sans-serif'],
+        'headline': ['"Hanken Grotesk"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+    <!-- Contextual Detail Header (Keeps Shell Nav & Actions) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="../property-feed/PropertyFeed.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to Hammamet stays</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-gutter-sm">
+          <a href="../property-feed/PropertyFeed.html" class="px-3.5 py-2 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg">
+            <span data-design-text-token="label-lg">Explore</span>
+          </a>
+          <a href="../bookings-manager/BookingsManager.html" class="px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Bookings</span>
+          </a>
+          <a href="../messages-inbox/MessagesInbox.html" class="px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change inline-flex items-center gap-1.5">
+            <span data-design-text-token="label-lg">Messages</span>
+            <span class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">
+              <span data-design-text-token="label-md">2</span>
+            </span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <button type="button" id="save-fav-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-md">Save</span>
+          </button>
+          <div class="flex items-center gap-gutter-sm pl-2 pr-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYZRyFhHXE-0WN0P_YmQBIIGWy0DYwbcPxRsOZme1kx-ZkbHpyNcQVXkhAZpce_LqIeZaD2KmQ17zoELYkNr8v9jQY4ysz-tSdDNRdeKyaSVEgGgF2-M3ctsr1OWzuMhaQI6arTLi0wz-DrBT9DNNu0yhNfdBwxAe041-8Wp9ydgDNIcNgw8ZYX5ozwRwr6ADqT-m6At2Jrq23hHTZacXXsSQXm1m09OQjwsvmQTDjLDIO4y8" alt="Ahmed" class="w-7 h-7 rounded-full object-cover" data-stitch-original-src="bc6f1424a434a138===../../images/avatar_ahmed.jpg">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Ahmed</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Detail Content -->
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Title & Meta -->
+      <section class="flex flex-wrap items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Apartment · Hammamet</span>
+            <span data-design-text-token="label-md" class="inline-flex items-center gap-1 font-label text-label-md text-light-on-surface tabular-nums">
+              <span class="material-symbols-outlined text-body-md text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              4.92 (28 reviews)
+            </span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Sunlit Seafront Apartment in Hammamet</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Corniche El Medina, Hammamet · 2 bedrooms · 4 guests · Sea view terrace</p>
+        </div>
+      </section>
+
+      <!-- Image Gallery (3-Photo Editorial Grid) -->
+      <section aria-label="Property gallery" class="grid grid-cols-12 gap-gutter-md">
+        <div class="col-span-8">
+          <img id="main-gallery-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCO_1Y6XEg29BTGXt87vr1HoHYso4xm92NXZzBpjZAu6LrfdjCg4IvvSxKl-1Fr3XKgK9loDBQPD75H-vBhqx67gP40hrsxkyqOGIxuTAPiH_MGeeROtUJ1UkZf-FJaTMFA8ilRct3L9la2mItE_scuSthdph-iqSUQZSy7aSUYnk4bRcbQXx5g8GeakuXbkY2q-kDD_bYsawnx62H6463g8kpfSy7BzL2UrK-LZhuxo1IwFJ0S1wtL6Igq" alt="Sunlit Hammamet apartment living room" class="w-full h-[420px] object-cover rounded border border-light-outline-variant" data-stitch-original-src="5ae244563c5ea9fe===../../images/hammamet_apt_main.jpg">
+        </div>
+        <div class="col-span-4 grid grid-rows-2 gap-gutter-md">
+          <button type="button" data-src="../../images/hammamet_apt_terrace.jpg" class="gallery-thumb text-left rounded overflow-hidden border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoluRpWz44hUjYWEZ2iaFZufR7M0H6yDEcNWMW055nVDZ7IU0WC839cfQeOdvwvJle6pd172JejGcC1p777rE-x_C1cknbhwacmQ7Lg4K5WX60Fj6T4SrfdfM0n4bSmwzRojkKBtmKytMyZNMwcBCzmr96Zz1IIypOC4d644g76yxz-tOoKnKj3F2-BtbmxR3w2LIRtH4dAFMwYIYyWhcXOnD_VZ7ZvwTNQZsM7nuKxuB0thiwZ9Q0pOn2DFw" alt="Private sea-view terrace in Hammamet" class="w-full h-[202px] object-cover" data-stitch-original-src="69423077521a522d===../../images/hammamet_apt_terrace.jpg">
+          </button>
+          <button type="button" data-src="../../images/hammamet_apt_bedroom.jpg" class="gallery-thumb text-left rounded overflow-hidden border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn5199Dpj5Mc-zmcOWczlq5ZG_4IFDVYFeMmSuc1AhGrOuIpe-EbRd1r1uRk2Hl3slXiIzmj5BEASYkFU_0eviVuouo7gNUlrF_G8lKJoOYU6vy8huDyXhAtTnCkq_LVkTb8N5sL-7NueQmDLpTg_yBiS7W798losM5FQh48TO4piv4zJzZ91k32yxfkFZ16oUfJfYhjdv01y6D0VzJYbtAUlj55Tzxy4wQtoPVelNFSd7m9Y2WyGelxElGdQ" alt="Bright minimalist bedroom with linen bedding" class="w-full h-[202px] object-cover" data-stitch-original-src="d2eb3beb0925d5a4===../../images/hammamet_apt_bedroom.jpg">
+          </button>
+        </div>
+      </section>
+
+      <!-- Two-Column Details + Sticky Booking Widget -->
+      <section class="grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left 7 Columns: Host, Description, Amenities, Reviews -->
+        <div class="col-span-7 flex flex-col gap-gutter-xl">
+          <!-- Host Card & Message Host Action -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiZc6JlxvxlWxelAp1ECwdfLePOKcIcbjag-uyKp6zYDjDxSIzQQUaa-Ycm_SZTDQ4vlQmvSbsqp12brb22MUKtGCqzUDdyf3kJCZTEW7keJOWQIS71Za7BfXjrLGsTqEHySL4S_JNkJDFIYoa8Iz7Z5FqbEgLWdpu5kxduaCUOHsMV-OJspRgHujbFjDvWya-57_4FlqCFW8SUvILCYuQwuOkY1mh93UhRJ4Yryfe0b6o0w" alt="Sara Ben Ali" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="a85c7bd8b86caaae===../../images/avatar_sara.jpg">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Hosted by Sara Ben Ali</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Propriétaire · Verified Host · Responds within 15 min</p>
+              </div>
+            </div>
+            <a href="../messages-inbox/MessagesInbox.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">chat_bubble</span>
+              <span data-design-text-token="label-lg">Message Sara</span>
+            </a>
+          </div>
+
+          <!-- Description -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">About this stay</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Steps from Hammamet&#39;s sandy shoreline and a short walk to the Medina, this sunlit two-bedroom apartment combines traditional whitewashed plaster with modern comfort. Enjoy morning espresso on the private sea-view terrace, high-speed fiber Wi-Fi, and quiet air-conditioned bedrooms.
+            </p>
+          </div>
+
+          <!-- Amenities -->
+          <div class="flex flex-col gap-gutter-md pt-4 border-t border-light-outline-variant">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Included equipment &amp; amenities</h2>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">wifi</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Fiber Wi-Fi (100 Mbps)</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">ac_unit</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Central Air Conditioning</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">beach_access</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Private Sea-View Terrace</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">kitchen</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Equipped Kitchen &amp; Espresso</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">local_parking</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Dedicated Courtyard Parking</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">local_laundry_service</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Washer &amp; Fresh Linens</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Post-Stay Reviews -->
+          <div class="flex flex-col gap-gutter-md pt-4 border-t border-light-outline-variant">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Guest reviews (28)</h2>
+              <span data-design-text-token="label-lg" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface tabular-nums">
+                <span class="material-symbols-outlined text-title-md text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4.92 average
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Amira K.</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">September 2026</p>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">5.0 ★</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Spotless apartment and the terrace view at sunrise is unforgettable. Sara welcomed us with fresh mint tea.</p>
+              </article>
+
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sami B.</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">August 2026</p>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9 ★</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Fast Wi-Fi for remote work and a 2-minute walk to the beach. Check-in was effortless.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Date-Range Booking Widget (Anti-Overlap + Auto-Calculated Total) -->
+        <aside class="col-span-5 sticky top-24">
+          <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 flex flex-col gap-gutter-md">
+            <div class="flex items-baseline justify-between">
+              <p data-design-text-token="headline-md" class="font-mono text-headline-md text-light-on-surface tabular-nums">150 DT <span class="font-body text-body-md text-light-on-surface-variant">/ night</span></p>
+              <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-md">Dates Available</span>
+            </div>
+
+            <!-- Date & Guest Inputs -->
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-1 p-3 rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Check-in</span>
+                <input type="text" value="Oct 12, 2026" readonly class="bg-transparent border-0 p-0 font-mono text-mono-md text-light-on-surface focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-1 p-3 rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Check-out</span>
+                <input type="text" value="Oct 17, 2026" readonly class="bg-transparent border-0 p-0 font-mono text-mono-md text-light-on-surface focus:ring-0">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Nights</span>
+                <select id="nights-select" class="w-full px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <option value="3">3 nights</option>
+                  <option value="4">4 nights</option>
+                  <option value="5" selected>5 nights</option>
+                  <option value="7">7 nights</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Guests</span>
+                <select class="w-full px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <option>1 guest</option>
+                  <option selected>2 guests</option>
+                  <option>3 guests</option>
+                  <option>4 guests</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- Anti-Overlap Calendar Check Notice -->
+            <div class="p-3 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">event_available</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Anti-overlap verified: no conflicting bookings between Oct 12 and Oct 17, 2026.
+              </p>
+            </div>
+
+            <!-- Auto-Calculated Price Breakdown -->
+            <div class="flex flex-col gap-gutter-sm pt-2 border-t border-light-outline-variant">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="body-md" id="nightly-calc-label" class="font-body text-body-md text-light-on-surface-variant">150 DT × 5 nights</span>
+                <span data-design-text-token="mono-md" id="nightly-subtotal" class="font-mono text-mono-md text-light-on-surface tabular-nums">750 DT</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cleaning &amp; service fee</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">45 DT</span>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Total</span>
+                <span data-design-text-token="title-lg" id="booking-total" class="font-mono text-title-lg text-light-on-surface tabular-nums">795 DT</span>
+              </div>
+            </div>
+
+            <!-- Primary CTA -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" id="request-booking-btn" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Request Booking · 795 DT</span>
+            </button>
+
+            <div id="booking-feedback" class="hidden p-3 rounded-sm bg-warning-container text-on-warning-container flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Booking sent to Sara (PENDING)</span>
+              <a href="../bookings-manager/BookingsManager.html" class="font-label text-label-md underline">View in Bookings</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant mt-gutter-xl">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-6 flex items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mini Airbnb · Tunisian Hospitality Marketplace · Prices in Tunisian Dinar (DT)</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../property-feed/PropertyFeed.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Explore</a>
+          <a href="../bookings-manager/BookingsManager.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Host Mode</a>
+          <a href="../messages-inbox/MessagesInbox.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Support</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const mainImg = document.getElementById('main-gallery-img');
+      document.querySelectorAll('.gallery-thumb').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          mainImg.src = btn.dataset.src;
+        });
+      });
+
+      const nightsSelect = document.getElementById('nights-select');
+      const calcLabel = document.getElementById('nightly-calc-label');
+      const subtotalEl = document.getElementById('nightly-subtotal');
+      const totalEl = document.getElementById('booking-total');
+      const reqBtn = document.getElementById('request-booking-btn');
+      const feedback = document.getElementById('booking-feedback');
+
+      nightsSelect.addEventListener('change', () => {
+        const nights = Number(nightsSelect.value);
+        const subtotal = nights * 150;
+        const total = subtotal + 45;
+        calcLabel.textContent = '150 DT × ' + nights + ' nights';
+        subtotalEl.textContent = subtotal + ' DT';
+        totalEl.textContent = total + ' DT';
+        reqBtn.querySelector('span').textContent = 'Request Booking · ' + total + ' DT';
+      });
+
+      reqBtn.addEventListener('click', () => {
+        feedback.classList.remove('hidden');
+      });
+
+      document.getElementById('save-fav-btn').addEventListener('click', (e) => {
+        const icon = e.currentTarget.querySelector('.material-symbols-outlined');
+        const filled = icon.style.fontVariationSettings.includes('1');
+        icon.style.fontVariationSettings = filled ? "'FILL' 0" : "'FILL' 1";
+        icon.classList.toggle('text-light-error', !filled);
+      });
+    })();
+  </script>
+
+
+</body></html>
